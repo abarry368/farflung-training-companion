@@ -1,0 +1,13 @@
+{
+    "name": "farflung-training-companion",
+    "version": "0.1.0",
+    "private": true,
+    "description": "Unofficial, fan-made, training plug-in for farflung.game that shows the flag, currency, head of state, affiliation and native name for Farflung's Learn Countries.",
+    "license": "MIT",
+    "engines": { "node": ">=20" },
+    "scripts": {
+        "reduce:world": "node scripts/reduce-world.mjs",
+        "build:data": "node scripts/build-data.mjs",
+        "test": "node --test"
+    }
+}
